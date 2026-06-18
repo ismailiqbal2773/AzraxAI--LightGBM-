@@ -1,0 +1,42 @@
+================================================================================
+     AZRAX AI PRO v5.0 — COMPLETE USER & DEVELOPER GUIDE
+================================================================================
+
+RUNNING THE BOT:
+    python azrax.py
+
+CLI CONFIGURATION OPTIONS:
+    --risk [conservative|moderate|aggressive]  (default: moderate)
+    --balance [amount]                         (default: 10000)
+    --license [key]                            (forces check of license key)
+    --prop-firm                                (activates strict prop firm drawdown rules)
+    --broker [exness|icmarkets|pepperstone]    (default: exness)
+    --account-type [auto|cent|dollar]          (default: auto-detect)
+    --mt5-login [id] --mt5-password [pass] --mt5-server [server]
+
+VALIDATION SUITE:
+    Verify performance and statistical robustness:
+    1. Full Validation (Backtest + Walk-Forward + Monte Carlo + Stress):
+       python validate.py
+    2. Quick validation (majors only):
+       python validate.py --quick
+    3. Monte Carlo only:
+       python validate.py --monte-carlo-only --iterations 10000
+
+DISTRIBUTION & LICENSE SETUP:
+    1. To generate key:
+       python keygen.py
+       (Choose tier, duration, and optional HWID binding. Unbound keys bind 
+        automatically on first run of the buyer's machine).
+    2. Buyer activation:
+       Provide the buyer with the generated key. They must paste it into 
+       a file named `LICENSE.txt` in the root folder or supply it via 
+       --license parameter.
+    3. Building the single-file executable:
+       python build.py
+       (Compiles the bot to dist/AzraxAI_Pro_v5_Package/ containing the .exe).
+
+DASHBOARD:
+    Access the real-time stats, interactive equity chart, and controls at:
+    http://localhost:8080
+================================================================================

@@ -1,0 +1,28 @@
+# ═══════════════════════════════════════════════════════════
+#  AZRAX AI PRO v4.0 — World-Class Forex Trading Bot
+#  ALL FREE — No paid dependencies
+# ═══════════════════════════════════════════════════════════
+
+# Core
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+
+# Market Data
+yfinance>=0.2.28
+
+# MT5 (Windows only — optional)
+MetaTrader5>=5.0.45
+
+# ML (lightweight)
+scikit-learn>=1.3.0
+lightgbm>=4.0.0
+
+# Dashboard
+flask>=3.0.0
+
+# Utils
+requests>=2.31.0
+
+# Build & Compilation
+pyinstaller>=6.0.0
